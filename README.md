@@ -19,7 +19,7 @@ The **Employee Salary Predictor** bridges the gap between machine learning model
 
 ## 🛠️ Tech Stack
 
-* **Frontend/Dashboard:** [Streamlit](https://streamlit.io/)
+* **Frontend/Dashboard:** [Streamlit](https://employee-salary-predictor09.streamlit.app/)
 * **Machine Learning & Modeling:** Python, Scikit-Learn, Pandas, NumPy
 * **Data Visualization:** Matplotlib / Seaborn / Plotly
 
